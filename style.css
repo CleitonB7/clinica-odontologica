@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+}
+
+/* style.css */
+body {
+  background: white;
+  color: black;
+}
+
+/* extra.css */
+body {
+  color: blue; /* se quiser sobrescrever */
+}
+
+/* Header */
+header {
+  background: #0e67b4;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+
+/* CONTAINER DO LOGIN */
+.container {
+  max-width: 350px;
+  margin: auto;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* BOTÕES DO MENU */
+nav button {
+  margin: 5px;
+  padding: 10px 20px;
+  background: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+nav button:hover {
+  background: #dceaff;
+}
+
+/* BOTÃO DO LOGIN */
+#login button {
+  width: 100%;
+}
+
+/* CONTEÚDO */
+main {
+  padding: 20px;
+}
+
+.secao {
+  display: none;
+}
+
+.ativa {
+  display: block;
+}
+
+/* FORMULÁRIOS */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+}
+
+input,
+button {
+  margin-top: 10px;
+  padding: 10px;
+}
+
+/* LISTA DE PACIENTES */
+#listaPacientes li {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 5px 0;
+}

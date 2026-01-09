@@ -1,0 +1,13 @@
+ClinicaOdontológica/
+│── index.html
+│── style.css
+│── script.js
+│── imagens/
+│
+└── backend/
+      │── server.js
+      │── database/
+      │── controllers/
+      │── routes/
+             pacientes.js
+             agenda.js
